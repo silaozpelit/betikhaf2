@@ -1,0 +1,82 @@
+#for i in range(0,10,2) (0:başlangıç değeri bu 5 de olabilir fark etmiyor,10 tane değer,2 de artış miktarı)
+
+#for(i=0;i<10,i=i+2)
+
+#dizi=['Ali','Eren','Metin','Burak'] #diziler 0.elemandan başlar
+#for i in range (len(dizi)):
+#print(i) =0,1,2,3,4print(i) =0,1,2,3,4
+#print(dizi[i])=Ali,Eren,Metin,Burak
+
+#dizi[]
+#for(i=0;dizi.lenght();i++)
+
+#print(len(dizi))=['Ali','Eren','Metin','Burak']
+#for i in range (len(dizi)):
+#print(i)
+#print(dizi[i])
+
+#fonksiyon tanımlarken def kulllanıyoruz
+#pass yazarız hata vermemesi için
+
+#önce list (input olarak)
+#betik fonksiyonun adı
+#while true mu yoksa for i in range(len(betik) mi
+#while true kullanıcaz çünkü ben dur diyene kadar devam edecek
+#while true sonsuz bi döngü olduğu için sayaç tutmak gerek
+
+#dizi=['Ali','Eren','Metin','Burak']
+#try:
+    #sayac=0
+    #while True:
+        #x=(dizi[sayac])
+        #print(dizi[sayac])
+        #print(sayac)
+        #sayac+=1   #sayac=sayac+1
+#except:
+    #print(sayac)
+
+
+#fonksiyon
+def betik (listem):
+    try:
+        sayac = 0
+        while True:
+            x=listem[sayac]
+            # print(sayac)
+            sayac+=1
+    except:
+        pass
+    return sayac
+
+#3den küçükse al 7den büyükse sat
+def trade(deger): #bunun inputu var
+    if deger<20:
+        print("lot alımı yapıldı")
+    elif deger<80:
+        print("lot satışı yapıldı")
+    else:
+        pass #bişey yapma
+
+
+#from program import betik
+#from program import trade
+from program import *
+
+#dizi2=['ali','veli','hasan''cemal','sıla','damla']
+#dizi3=['hasan''cemal','sıla','damla']
+#dizi4=['sıla','damla']
+#dizi5=['ali','veli','hasan','ceyhun','cemal','sıla','damla']
+#dizi6=['ali','veli','hasan''cemal','sıla','damla']
+
+#dizilerin hepsini atamak için
+diziler=[['ali','veli','hasan''cemal','sıla','damla'],['hasan''cemal','sıla','damla'],['sıla','damla'],
+['ali','veli','hasan','ceyhun','cemal','sıla','damla'],['ali','veli','hasan''cemal','sıla','damla'] ]
+
+for i in diziler:
+    rsi=betik(i) #betik= dizi eleman sayısı verir(1.dizi,2.dizi,...
+    trade(rsi)   #trade fonksiyonu çalışacak
+
+import random
+while True:
+    r=random.randint(1,100)
+    trade(r)
